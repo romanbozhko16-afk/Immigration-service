@@ -102,6 +102,8 @@ retention). Config rejects anything else.
   uscis_assistant.api.app:app_factory`.
 - `README.md` — done (step 11). Written for attorneys; keep it accurate to the code and
   update it together with any change to the legal principles or data handling.
+- `LICENSE` — GNU AGPL-3.0-only. The official USCIS PDFs and quotes from them are not
+  covered (see README). Do not change the license without the owner.
 - `docs/STATUS.md` — current state and next steps (read first).
 - `docs/DECISIONS.md` — decisions and why.
 - `docs/LOG.md` — step-by-step history with commit hashes.

@@ -24,7 +24,7 @@ Contents: [Legal Principles](#legal-principles-of-the-product) ·
 [How the Principles Are Enforced](#how-the-principles-are-enforced) ·
 [Data Protection](#data-protection) · [Questions for Attorney Review](#questions-for-attorney-review) ·
 [Known Limitations](#known-limitations) · [Architecture](#architecture) ·
-[Getting Started](#getting-started)
+[Getting Started](#getting-started) · [License](#license)
 
 ---
 
@@ -319,3 +319,22 @@ HTTPS.
 
 Other scripts: `scripts/list_pdf_fields.py` (regenerate the PDF field list),
 `scripts/eval_advice_classifier.py` (live test of the advice classifier; calls the paid API).
+
+---
+
+## License
+
+Copyright (C) 2026 the Immigration-service contributors.
+
+This program is free software: you can redistribute it and/or modify it under the terms of
+the GNU Affero General Public License, version 3 only (SPDX: `AGPL-3.0-only`). See
+[`LICENSE`](LICENSE).
+
+In short (this summary is not part of the license; the `LICENSE` text governs): you may use,
+change and share the code, including commercially. If you modify it and let people use your
+version over a network, you must offer them the source code of your version under the same
+license.
+
+The official USCIS documents in `forms/i765/source/` (the form and its instructions) and the
+passages quoted from them are included unmodified for reference. They are not covered by
+this license.

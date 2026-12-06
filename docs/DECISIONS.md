@@ -155,3 +155,11 @@ Format: date — decision — why. Newest last. Owner = the product owner.
 - **2026-10-18 — The README does not quote 8 CFR 1.2.** The regulation's text could not be
   re-checked (ecfr.gov and govinfo.gov are not reachable from the sandbox), so the README
   names the question for the attorney without quoting it.
+- **2026-12-06 — License: GNU AGPL-3.0-only (owner's choice).** The Claude for Open Source
+  program requires at least one project under an OSI-approved license, and a repo without a
+  license is not open source (default copyright applies). AGPL keeps modified copies that are
+  offered as a network service open, which protects the planned paid service from closed
+  forks; the copyright holder is not limited by it. "-only" rather than "-or-later" keeps the
+  choice of future license versions with the owner. The official USCIS PDFs and the passages
+  quoted from them are excluded from the license (stated in README). The license text is the
+  unmodified AGPL-3.0 text, taken from GitHub's choosealicense.com repository.

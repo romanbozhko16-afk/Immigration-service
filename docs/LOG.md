@@ -186,7 +186,7 @@ commit that adds a log entry is not itself listed (it appears in the next entry)
   shell twice; fixed by running kill in a separate call with a bracketed pattern.
 - 30 API tests; 1030 in total; 6 mutation checks fail as expected.
 
-## Step 11 — Final README (see `git log` for the hash, 2026-10-18)
+## Step 11 — `409bb71` Final README (2026-10-18)
 
 - Owner approved step 10. Rewrote `README.md` for attorneys: 10 Legal Principles (draft for
   attorney review), a table mapping each principle to its mechanism and tests, data
@@ -198,3 +198,13 @@ commit that adds a log entry is not itself listed (it appears in the next entry)
 - Tried to re-check the text of 8 CFR 1.2: ecfr.gov and govinfo.gov are blocked from the
   sandbox and a web search did not return the text, so the README does not quote it.
 - No code changes; 1030 tests pass.
+
+## License (see `git log` for the hash, 2026-12-06)
+
+- The owner is applying to Anthropic's Claude for Open Source program. Its terms
+  (anthropic.com/claude-for-oss-terms) require a project under an OSI-approved license; the
+  repo had none. Owner chose AGPL-3.0 (`AGPL-3.0-only`).
+- Added `LICENSE` (unmodified AGPL-3.0 text, 661 lines), `license` in `pyproject.toml`
+  (build metadata checked: License-Expression and License-File are set), and a License
+  section in `README.md` that excludes the official USCIS documents.
+- No code changes; tests and lint re-run.

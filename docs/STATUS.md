@@ -1,6 +1,6 @@
 # Project status
 
-*Last updated: 2026-10-18, after step 11 (all planned steps done; awaiting owner review).*
+*Last updated: 2026-12-06, license added after step 11 (all planned steps done).*
 
 ## Where we stopped
 
@@ -22,6 +22,10 @@
   `src/uscis_assistant/web/static/`).
 - **Step 11 is done and awaiting the owner's review** (final `README.md` for attorneys;
   1030 tests pass).
+- **License added on 2026-12-06:** GNU AGPL-3.0-only (`LICENSE`), for the owner's application
+  to Anthropic's Claude for Open Source program. The application is the owner's to submit;
+  the program contacts only approved applicants, and resubmitting may be treated as a
+  duplicate.
 - The owner works from a phone and may continue in Codex or Claude Code. This file is the
   handoff: read it, then continue with "Next action".
 
